@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "date": "2026-11-09 10:01",
+    "python": "3.13.16",
+    "n": 90,
+    "transformers": "5.22.1",
+    "torch": "2.14.1+cu130",
+    "device": "Tesla T4"
+  },
+  "example": {
+    "traditional": "，原告就其主張之上開事實，業據提出工程承攬合約書、估價單、驗收完成之相關紀錄（兩",
+    "simplified": "，原告就其主张之上开事实，业据提出工程承揽合约书、估价单、验收完成之相关纪录（两"
+  },
+  "results": {
+    "thunlp/Lawformer|繁體輸入": {
+      "raw": {
+        "accuracy": 0.6722,
+        "macro_f1": 0.6601,
+        "unk_rate": 0.0019
+      },
+      "masked": {
+        "accuracy": 0.2944,
+        "macro_f1": 0.283,
+        "unk_rate": 0.003
+      },
+      "plaintiff": {
+        "accuracy": 0.3889,
+        "macro_f1": 0.3658,
+        "unk_rate": 0.003
+      }
+    },
+    "thunlp/Lawformer|簡體輸入": {
+      "raw": {
+        "accuracy": 0.6556,
+        "macro_f1": 0.6459,
+        "unk_rate": 0.0019
+      },
+      "masked": {
+        "accuracy": 0.3278,
+        "macro_f1": 0.3214,
+        "unk_rate": 0.003
+      },
+      "plaintiff": {
+        "accuracy": 0.3667,
+        "macro_f1": 0.348,
+        "unk_rate": 0.0031
+      }
+    },
+    "hfl/chinese-roberta-wwm-ext|簡體輸入": {
+      "raw": {
+        "accuracy": 0.5889,
+        "macro_f1": 0.5784,
+        "unk_rate": 0.0019
+      },
+      "masked": {
+        "accuracy": 0.3722,
+        "macro_f1": 0.3647,
+        "unk_rate": 0.003
+      },
+      "plaintiff": {
+        "accuracy": 0.4611,
+        "macro_f1": 0.4603,
+        "unk_rate": 0.0031
+      }
+    }
+  }
+}

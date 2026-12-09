@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Data files are kept in a separate private repository
+01_原始與判定資料/
+02_傳統機器學習/*.csv
+03_深度學習/*.csv
+04_資料判定程式/
+06_複核表/

@@ -1,0 +1,7 @@
+{
+  "vocab_size": 1781,
+  "struct_dim": 18,
+  "max_len": 800,
+  "total_params": 281818,
+  "trainable_params": 281818
+}
